@@ -13,6 +13,7 @@
   - `epic-spelunky-conversion` for `spelunka-r54`
   - `epic-graphics-update` for `spelunka-bx5`
   - `epic-hotfix` for `spelunka-ncf`
+  - `epic-decompilation` for `spelunka-qxg`
 - Track every hotfix ticket as a direct child of the `Hotfix` epic (`spelunka-ncf`) and apply the `epic-hotfix` label.
 
 ## Database conventions
